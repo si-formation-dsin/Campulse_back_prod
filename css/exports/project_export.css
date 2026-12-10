@@ -32,10 +32,10 @@ h2 {
 }
 
 .flex>* {
-    flex-basis: 0;
-    flex-grow: 1;
-    flex-shrink: 1;
-    /* overflow: auto; */
+
+    flex-basis: auto;
+    flex-grow: 0;
+    min-height: 0;
 }
 
 .flex-direction-column {
